@@ -1,4 +1,4 @@
-#TechNova-Technology Solutions
+# TechNova-Technology Solutions
 
 ## Project Description
 
